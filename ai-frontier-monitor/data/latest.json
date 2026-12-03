@@ -1,181 +1,181 @@
 {
-  "retrieved_at_utc": "2026-12-02T10:58:32+00:00",
-  "source_content_last_changed_at_utc": "2026-11-27T21:25:53+00:00",
+  "retrieved_at_utc": "2026-12-03T15:07:42+00:00",
+  "source_content_last_changed_at_utc": "2026-12-03T15:07:42+00:00",
   "source_http_last_modified": null,
   "source_url": "https://epoch.ai/data/eci_scores.csv",
-  "sha256_source_csv": "546857104147de425a2027b8e719f7ba4c8c20cb2667c25c419ddbb2fc176982",
-  "total_rows": 263,
+  "sha256_source_csv": "cce4d3b2a28fec971ec19fee4f910560a493436b21175869f0f1a460c34e89b8",
+  "total_rows": 264,
   "observed": {
-    "lead_months": 6.951946305814797,
-    "target_china_eci": 161.11,
+    "lead_months": 6.9497914684937285,
+    "target_china_eci": 160.92,
     "regions": {
       "US": {
         "frontier": [
           {
             "date": "2024-01-25",
-            "eci": 124.74,
+            "eci": 124.8,
             "name": "GPT-4 Turbo (Nov 2023)",
             "org": "OpenAI",
-            "lo": 121.38,
-            "hi": 127.73
+            "lo": 121.62,
+            "hi": 127.83
           },
           {
             "date": "2024-02-29",
-            "eci": 125.58,
+            "eci": 125.6,
             "name": "Claude 3 Opus",
             "org": "Anthropic",
-            "lo": 122.68,
-            "hi": 128.25
+            "lo": 122.73,
+            "hi": 128.19
           },
           {
             "date": "2024-04-09",
-            "eci": 125.83,
+            "eci": 125.91,
             "name": "GPT-4 Turbo (Apr 2024)",
             "org": "OpenAI",
-            "lo": 122.73,
-            "hi": 128.72
+            "lo": 122.95,
+            "hi": 128.7
           },
           {
             "date": "2024-05-13",
-            "eci": 128.14,
+            "eci": 128.11,
             "name": "GPT-4o (May 2024)",
             "org": "OpenAI",
-            "lo": 125.37,
-            "hi": 130.69
+            "lo": 125.42,
+            "hi": 130.67
           },
           {
             "date": "2024-09-12",
             "eci": 135.27,
             "name": "o1-mini",
             "org": "OpenAI",
-            "lo": 133.11,
-            "hi": 137.26
+            "lo": 133.09,
+            "hi": 137.34
           },
           {
             "date": "2024-12-17",
-            "eci": 141.18,
+            "eci": 141.17,
             "name": "o1",
             "org": "OpenAI",
-            "lo": 139.53,
-            "hi": 142.77
+            "lo": 139.55,
+            "hi": 142.74
           },
           {
             "date": "2025-03-31",
-            "eci": 143.97,
+            "eci": 143.95,
             "name": "Gemini 2.5 Pro (Mar 2025)",
             "org": "Google DeepMind",
-            "lo": 142.03,
-            "hi": 145.95
+            "lo": 141.97,
+            "hi": 145.9
           },
           {
             "date": "2025-04-16",
-            "eci": 147.06,
+            "eci": 147.03,
             "name": "o3",
             "org": "OpenAI",
-            "lo": 145.64,
-            "hi": 148.53
+            "lo": 145.53,
+            "hi": 148.52
           },
           {
             "date": "2025-06-10",
-            "eci": 147.46,
+            "eci": 147.43,
             "name": "o3-pro",
             "org": "OpenAI",
-            "lo": 145.65,
-            "hi": 149.21
+            "lo": 145.58,
+            "hi": 149.35
           },
           {
             "date": "2025-09-29",
-            "eci": 147.59,
+            "eci": 147.53,
             "name": "Claude Sonnet 4.5",
             "org": "Anthropic",
-            "lo": 146.19,
-            "hi": 149.0
+            "lo": 146.03,
+            "hi": 149.04
           },
           {
             "date": "2025-10-07",
-            "eci": 151.29,
+            "eci": 151.33,
             "name": "GPT-5 Pro",
             "org": "OpenAI",
-            "lo": 149.38,
-            "hi": 153.29
+            "lo": 149.46,
+            "hi": 153.31
           },
           {
             "date": "2025-11-18",
-            "eci": 153.03,
+            "eci": 152.99,
             "name": "Gemini 3 Pro",
             "org": "Google DeepMind",
-            "lo": 151.46,
-            "hi": 154.65
+            "lo": 151.36,
+            "hi": 154.7
           },
           {
             "date": "2025-12-11",
-            "eci": 157.36,
+            "eci": 157.33,
             "name": "GPT-5.2 Pro",
             "org": "OpenAI",
-            "lo": 155.12,
-            "hi": 159.9
+            "lo": 155.02,
+            "hi": 159.87
           },
           {
             "date": "2026-03-05",
-            "eci": 160.3,
+            "eci": 160.19,
             "name": "GPT-5.4 Pro",
             "org": "OpenAI",
-            "lo": 157.95,
-            "hi": 162.91
+            "lo": 157.76,
+            "hi": 162.9
           },
           {
             "date": "2026-04-23",
-            "eci": 162.78,
+            "eci": 162.69,
             "name": "GPT-5.5 Pro",
             "org": "OpenAI",
-            "lo": 160.16,
-            "hi": 165.71
+            "lo": 160.06,
+            "hi": 165.56
           },
           {
             "date": "2026-06-09",
-            "eci": 164.12,
+            "eci": 163.93,
             "name": "Claude Fable 5",
             "org": "Anthropic",
-            "lo": 161.77,
-            "hi": 166.72
+            "lo": 161.53,
+            "hi": 166.54
           },
           {
             "date": "2026-07-24",
-            "eci": 164.63,
+            "eci": 164.41,
             "name": "Claude Opus 5",
             "org": "Anthropic",
-            "lo": 162.16,
-            "hi": 167.33
+            "lo": 161.98,
+            "hi": 167.07
           },
           {
             "date": "2026-09-01",
-            "eci": 166.94,
+            "eci": 166.71,
             "name": "Claude Fable 5.1",
             "org": "Anthropic",
-            "lo": 164.28,
-            "hi": 169.86
+            "lo": 164.08,
+            "hi": 169.58
           },
           {
             "date": "2026-09-03",
-            "eci": 169.09,
+            "eci": 168.87,
             "name": "GPT-6 Astra",
             "org": "OpenAI",
-            "lo": 166.22,
-            "hi": 172.36
+            "lo": 166.01,
+            "hi": 171.94
           },
           {
             "date": "2026-11-09",
-            "eci": 173.16,
+            "eci": 172.87,
             "name": "Claude Fable 5.2",
             "org": "Anthropic",
-            "lo": 169.73,
-            "hi": 176.88
+            "lo": 169.46,
+            "hi": 176.52
           }
         ],
         "fit": {
-          "slope": 1.4130984006852723,
-          "intercept": 122.76466809579395,
-          "r2": 0.9881746155781979,
+          "slope": 1.404820345239094,
+          "intercept": 122.85114544120535,
+          "r2": 0.9881462049000413,
           "n": 20
         },
         "models_in_scope": 141,
@@ -185,164 +185,164 @@
         "frontier": [
           {
             "date": "2024-05-07",
-            "eci": 120.78,
+            "eci": 120.8,
             "name": "DeepSeek-V2 (MoE-236B, May 2024)",
             "org": "DeepSeek",
-            "lo": 113.8,
-            "hi": 127.84
+            "lo": 114.31,
+            "hi": 127.31
           },
           {
             "date": "2024-06-07",
-            "eci": 122.36,
+            "eci": 122.41,
             "name": "Qwen2-72B",
             "org": "Alibaba",
-            "lo": 118.6,
-            "hi": 125.69
+            "lo": 118.79,
+            "hi": 125.59
           },
           {
             "date": "2024-09-19",
-            "eci": 127.19,
+            "eci": 127.22,
             "name": "Qwen2.5-72B",
             "org": "Alibaba",
-            "lo": 124.37,
-            "hi": 129.76
+            "lo": 124.38,
+            "hi": 129.87
           },
           {
             "date": "2024-12-26",
-            "eci": 131.65,
+            "eci": 131.64,
             "name": "DeepSeek-V3",
             "org": "DeepSeek",
-            "lo": 129.05,
-            "hi": 133.96
+            "lo": 129.14,
+            "hi": 134.03
           },
           {
             "date": "2025-01-20",
-            "eci": 138.56,
+            "eci": 138.57,
             "name": "DeepSeek-R1",
             "org": "DeepSeek",
-            "lo": 136.7,
-            "hi": 140.31
+            "lo": 136.65,
+            "hi": 140.38
           },
           {
             "date": "2025-05-28",
-            "eci": 140.7,
+            "eci": 140.68,
             "name": "DeepSeek-R1 (May 2025)",
             "org": "DeepSeek",
-            "lo": 138.94,
+            "lo": 138.91,
             "hi": 142.43
           },
           {
             "date": "2025-07-12",
-            "eci": 141.23,
+            "eci": 141.2,
             "name": "Kimi K2 (Jul 2025)",
             "org": "Moonshot",
-            "lo": 138.42,
-            "hi": 143.82
+            "lo": 138.2,
+            "hi": 143.91
           },
           {
             "date": "2025-07-25",
             "eci": 143.27,
             "name": "Qwen3-235B-A22B-Thinking (Jul 2025)",
             "org": "Alibaba",
-            "lo": 141.36,
-            "hi": 145.15
+            "lo": 141.37,
+            "hi": 145.13
           },
           {
             "date": "2025-09-29",
-            "eci": 144.42,
+            "eci": 144.4,
             "name": "DeepSeek-V3.2-Exp",
             "org": "DeepSeek",
-            "lo": 142.14,
-            "hi": 146.77
+            "lo": 142.12,
+            "hi": 146.79
           },
           {
             "date": "2025-11-06",
-            "eci": 145.47,
+            "eci": 145.44,
             "name": "Kimi K2 Thinking",
             "org": "Moonshot",
-            "lo": 143.69,
-            "hi": 147.25
+            "lo": 143.6,
+            "hi": 147.27
           },
           {
             "date": "2025-12-01",
-            "eci": 146.24,
+            "eci": 146.21,
             "name": "DeepSeek-V3.2",
             "org": "DeepSeek",
-            "lo": 144.74,
-            "hi": 147.68
+            "lo": 144.71,
+            "hi": 147.69
           },
           {
             "date": "2026-01-27",
-            "eci": 148.79,
+            "eci": 148.77,
             "name": "Kimi K2.5",
             "org": "Moonshot",
-            "lo": 147.32,
-            "hi": 150.3
+            "lo": 147.23,
+            "hi": 150.39
           },
           {
             "date": "2026-03-31",
-            "eci": 148.88,
+            "eci": 148.9,
             "name": "Qwen 3.6 Plus",
             "org": "Alibaba",
             "lo": 146.86,
-            "hi": 150.89
+            "hi": 150.91
           },
           {
             "date": "2026-04-07",
-            "eci": 150.71,
+            "eci": 150.63,
             "name": "GLM-5.1",
             "org": "Z.ai (Zhipu AI)",
-            "lo": 148.73,
-            "hi": 152.7
+            "lo": 148.59,
+            "hi": 152.65
           },
           {
             "date": "2026-04-20",
-            "eci": 151.74,
+            "eci": 151.72,
             "name": "Kimi K2.6",
             "org": "Moonshot",
-            "lo": 150.01,
-            "hi": 153.54
+            "lo": 149.97,
+            "hi": 153.55
           },
           {
             "date": "2026-05-19",
-            "eci": 154.64,
+            "eci": 154.39,
             "name": "Qwen3.7-Max",
             "org": "Alibaba",
-            "lo": 152.69,
-            "hi": 156.72
+            "lo": 152.41,
+            "hi": 156.41
           },
           {
             "date": "2026-07-16",
-            "eci": 158.55,
+            "eci": 158.37,
             "name": "Kimi K3",
             "org": "Moonshot",
-            "lo": 156.6,
-            "hi": 160.68
+            "lo": 156.41,
+            "hi": 160.48
           },
           {
             "date": "2026-10-17",
-            "eci": 159.39,
+            "eci": 159.23,
             "name": "DeepSeek V4.1 Flash 1017",
             "org": "DeepSeek",
-            "lo": 157.16,
-            "hi": 161.82
+            "lo": 157.07,
+            "hi": 161.6
           },
           {
             "date": "2026-10-23",
-            "eci": 161.11,
+            "eci": 160.92,
             "name": "Kimi K3.1 Pro",
             "org": "Moonshot",
-            "lo": 158.88,
-            "hi": 163.52
+            "lo": 158.72,
+            "hi": 163.31
           }
         ],
         "fit": {
-          "slope": 1.289455551365561,
-          "intercept": 117.15557039830465,
-          "r2": 0.9763516161250425,
+          "slope": 1.2825284007010787,
+          "intercept": 117.251797527746,
+          "r2": 0.9764820810813896,
           "n": 19
         },
-        "models_in_scope": 61,
+        "models_in_scope": 62,
         "latest_release": "2026-11-16"
       }
     },
